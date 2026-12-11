@@ -9,7 +9,7 @@ export function showError(input, messageElement, message){
   if (messageElement) {
     messageElement.textContent = message;
     messageElement.classList.add("label--error");
-    messageElement.setAttribute("role", "alert");
+   
   } else {
     console.warn("Error message element not found for displaying error:", messageElement);
   }
@@ -24,7 +24,7 @@ export function clearError(input, messageElement){
   if (messageElement) {
     messageElement.textContent = "";
     messageElement.classList.remove("label--error");
-    messageElement.removeAttribute("role");
+    
   } else {
     console.warn("Error message element not found for clearing error:", messageElement);
   }
