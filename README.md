@@ -67,7 +67,7 @@ Users should be able to:
 
 | _Success Message_ | _Success Message Active_ |
 | ------------------ | ------------------------ |
-| ![Mobile Success Message](./public/assets/screenshots/mobile-sucess.png) | ![Mobile Success Message Active](./public/assets/screenshots/mobile-success-active.png) |
+| ![Mobile Success Message](./public/assets/screenshots/mobile-success.png) | ![Mobile Success Message Active](./public/assets/screenshots/mobile-success-active.png) |
 
 #### Tablet (768x914)
 
