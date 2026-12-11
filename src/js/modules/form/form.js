@@ -47,7 +47,7 @@ export function createForm() {
     clearError(refs.inputEmail, refs.errorMessage);
     showSuccessUI({
       formSection: refs.formSection,
-      email: refs.inputEmail.value,
+      email: emailValue.email,
       successEmail: refs.successEmail,
       successSection: refs.successSection,
       successTitle: refs.successTitle,
