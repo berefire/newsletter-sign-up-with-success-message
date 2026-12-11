@@ -75,14 +75,10 @@ export function createForm() {
   }
 
   function handleEscape(event) {
-    if (event.key === "Escape") {
-      showFormUI({
-        formSection: refs.formSection,
-        successSection: refs.successSection,
-      });
+    if ( event.key !== "Escape") return;
+    if(refs.successSection.classList.contains("hidden")) return;
 
-      focusElement(refs.inputEmail);
-    }
+    handleDismiss();
   }
 
   /* ============== EVENTS =============== */
